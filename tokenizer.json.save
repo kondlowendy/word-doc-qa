@@ -1,0 +1,14 @@
+cat > tokenizer.json << EOF
+{
+  "tokenizer_type": "basic",
+  "vocab": {
+    "[UNK]": 0,
+    "[PAD]": 1,
+    "hello": 2,
+    "world": 3
+  },
+  "special_tokens": ["[UNK]", "[PAD]"]
+}
+EOF
+
+

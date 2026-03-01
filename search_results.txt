@@ -1,0 +1,9 @@
+Search results for keyword 'sample':
+
+Line 1: Hello, this is my sample document
+
+📊 Document Statistics:
+Total words: 6
+Unique words: 6
+Total sentences: 1
+Average words per sentence: 6.00

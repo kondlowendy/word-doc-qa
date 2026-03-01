@@ -1,0 +1,1 @@
+/home/webster/word-doc-qa/target/debug/word-doc-qa: /home/webster/word-doc-qa/src/docx_loader.rs /home/webster/word-doc-qa/src/main.rs /home/webster/word-doc-qa/src/model.rs /home/webster/word-doc-qa/src/tokenizer.rs
